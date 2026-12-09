@@ -1,0 +1,29 @@
+{
+  "skills": [
+    {
+      "source": "https://github.com/cursor/plugins/tree/main/pstack",
+      "skills": [
+        "unslop",
+        "ketchup"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "skills": [
+        "grilling",
+        "grill-me",
+        "grill-with-docs",
+        "improve-codebase-architecture"
+      ]
+    }
+  ],
+  "deprecated": [
+    {
+      "source": "achimala/dream-loop",
+      "skills": [
+        "dream-loop"
+      ],
+      "reason": "Specialized high-token visual/3D iteration loop; not part of active daily engineering workflow."
+    }
+  ]
+}
