@@ -12,6 +12,7 @@ My personal, minimal stack of AI coding skills and engineering workflows.
 
 | Skill | Source | Purpose |
 |---|---|---|
+| `ste` | [`skills/ste`](./skills/ste/SKILL.md) (original) | Format responses in ASD-STE100 (Simplified Technical English) |
 | `unslop` | [cursor/plugins (pstack)](https://github.com/cursor/plugins/tree/main/pstack) | Strip AI writing tells and filler from prose |
 | `ketchup` | [cursor/plugins (pstack)](https://github.com/cursor/plugins/tree/main/pstack) | Summarize session progress and pending decisions cleanly |
 | `grilling` | [mattpocock/skills](https://github.com/mattpocock/skills) | Design-tree interview engine to eliminate unstated assumptions |
@@ -46,7 +47,7 @@ Target another agent harness explicitly with `-a`:
 ./scripts/sync.sh -a claude-code install
 ```
 
-Once original skills are added under [`skills/`](./skills/), anyone can install them directly without cloning:
+Install original skills from [`skills/`](./skills/) directly without cloning:
 
 ```bash
 npx skills add Kepard/kstack
