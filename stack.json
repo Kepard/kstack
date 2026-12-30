@@ -15,6 +15,18 @@
         "grill-with-docs",
         "improve-codebase-architecture"
       ]
+    },
+    {
+      "source": "herdrdev/herdr-core",
+      "skills": [
+        "herdr-core"
+      ]
+    },
+    {
+      "source": "herdrdev/herdr",
+      "skills": [
+        "herdr"
+      ]
     }
   ],
   "deprecated": [

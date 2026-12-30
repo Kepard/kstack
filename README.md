@@ -19,6 +19,8 @@ My personal, minimal stack of AI coding skills and engineering workflows.
 | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills) | Stateless chat wrapper around `grilling` |
 | `grill-with-docs` | [mattpocock/skills](https://github.com/mattpocock/skills) | Stateful `grilling` that captures ADRs and glossary entries |
 | `improve-codebase-architecture` | [mattpocock/skills](https://github.com/mattpocock/skills) | Audit a codebase for deepening opportunities and grill through fixes |
+| `herdr-core` | [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) | Manage persistent background tasks, terminals, and multi-agent coordination via `hc` |
+| `herdr` | [herdrdev/herdr](https://github.com/herdrdev/herdr) | Control Herdr panes, tabs, workspaces, and agent sessions |
 
 ## Usage
 
@@ -69,5 +71,4 @@ kstack/
 Areas and tools I am actively exploring before deciding whether they earn a permanent spot in `stack.json`:
 
 - **[github/spec-kit](https://github.com/github/spec-kit)** — Spec-Driven Development (`specify` CLI) for structured spec -> plan -> task execution.
-- **[herdrdev](https://github.com/herdrdev)** — Persistent headless runtime (`herdr-core`) and workspace manager for parallel coding agents.
 - **Focus areas** — Agent harnesses and execution pipelines, software factories, and high-load service scalability.
